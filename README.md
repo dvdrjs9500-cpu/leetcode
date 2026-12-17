@@ -8,14 +8,14 @@ Solving 5 LeetCode problems every day — building consistency, sharpening probl
 
 ## 📌 About
 
-This repository documents my daily practice of Data Structures & Algorithms through LeetCode. The goal is simple: **2 problems a day, every day, no excuses.**
+This repository documents my daily practice of Data Structures & Algorithms through LeetCode. The goal is simple: **5 problems a day, every day, no excuses.**
 
 | | |
 |---|---|
 | 🎯 **Goal** | Build strong DSA fundamentals for placements & competitive coding |
 | 📅 **Routine** | 5 problems/day |
-| 🧠 **Focus Areas** | Arrays, Strings, Linked Lists, Math, Two Pointers, Backtracking, Dynamic Programming, and more (expanding as I go) |
-| 📊 **Solved So Far** | 87 problems |
+| 🧠 **Focus Areas** | Arrays, Strings, Linked Lists, Math, Two Pointers, Bit Manipulation, Backtracking, Dynamic Programming, and more (expanding as I go) |
+| 📊 **Solved So Far** | 89 problems |
 
 ---
 
@@ -110,6 +110,8 @@ This repository documents my daily practice of Data Structures & Algorithms thro
 | 85 | Maximal Rectangle | Find the largest rectangle containing only 1's in a binary matrix using histogram reduction |
 | 86 | Partition List | Partition a linked list around value x while preserving relative order |
 | 87 | Scramble String | Determine if a string is a scrambled version of another using memoized recursion |
+| 88 | Merge Sorted Array | Merge two sorted arrays in-place using three pointers from the end |
+| 89 | Gray Code | Generate an n-bit Gray code sequence using bitwise manipulation |
 
 *(Table updated as new problems are solved)*
 
@@ -123,7 +125,7 @@ Solutions are written and organized problem-wise, with clean, readable code and 
 
 ## 📈 Why I'm Doing This
 
-Consistency beats intensity. Two problems a day may seem small, but over weeks and months, it compounds into real skill, confidence, and interview readiness. This repo is proof of the process — not just the destination.
+Consistency beats intensity. Five problems a day compounds quickly over weeks and months into real skill, confidence, and interview readiness. This repo is proof of the process — not just the destination.
 
 ---
 
